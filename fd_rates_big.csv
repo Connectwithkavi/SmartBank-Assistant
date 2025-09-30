@@ -1,0 +1,5 @@
+tenor_days,customer_type,rate
+365,Regular,6.75
+365,Senior Citizen,7.25
+730,Regular,7.0
+1095,Senior Citizen,7.5

@@ -1,0 +1,101 @@
+ticket_id,account_last4,type,status,created_at
+C001,1008,Net banking issue,Open,2025-01-27
+C002,1028,Unauthorized txn,In Progress,2025-08-26
+C003,1029,Unauthorized txn,In Progress,2025-02-15
+C004,1009,Mobile app issue,In Progress,2025-07-08
+C005,1009,Unauthorized txn,Resolved,2025-09-07
+C006,1016,Net banking issue,In Progress,2025-09-03
+C007,1044,Mobile app issue,In Progress,2025-06-03
+C008,1005,Net banking issue,In Progress,2025-01-28
+C009,1034,Mobile app issue,Resolved,2025-03-03
+C010,1040,Mobile app issue,In Progress,2025-03-03
+C011,1002,Unauthorized txn,Open,2025-06-02
+C012,1040,Net banking issue,Open,2025-06-21
+C013,1047,Unauthorized txn,Resolved,2025-01-30
+C014,1006,Unauthorized txn,Resolved,2025-09-11
+C015,1010,Net banking issue,Open,2025-04-07
+C016,1002,Net banking issue,Open,2025-08-29
+C017,1018,Net banking issue,Resolved,2025-05-10
+C018,1027,ATM failed,Open,2025-07-10
+C019,1033,Mobile app issue,In Progress,2025-05-26
+C020,1043,ATM failed,Open,2025-09-09
+C021,1011,Unauthorized txn,In Progress,2025-03-06
+C022,1024,ATM failed,Resolved,2025-02-25
+C023,1037,ATM failed,Open,2025-09-02
+C024,1029,Net banking issue,Resolved,2025-07-08
+C025,1016,Unauthorized txn,Resolved,2025-08-08
+C026,1018,ATM failed,Open,2025-09-07
+C027,1028,Net banking issue,In Progress,2025-03-24
+C028,1019,Mobile app issue,In Progress,2025-03-24
+C029,1016,Mobile app issue,Resolved,2025-08-20
+C030,1012,Mobile app issue,Resolved,2025-01-22
+C031,1006,ATM failed,Resolved,2025-07-01
+C032,1036,Net banking issue,In Progress,2025-09-19
+C033,1018,Net banking issue,Open,2025-07-11
+C034,1042,Mobile app issue,Resolved,2025-08-22
+C035,1000,Unauthorized txn,In Progress,2025-08-08
+C036,1047,Mobile app issue,Resolved,2025-08-24
+C037,1049,ATM failed,In Progress,2025-08-28
+C038,1022,ATM failed,In Progress,2025-08-09
+C039,1012,Net banking issue,In Progress,2025-07-09
+C040,1048,ATM failed,In Progress,2025-07-20
+C041,1006,Unauthorized txn,Resolved,2025-07-14
+C042,1028,Unauthorized txn,In Progress,2025-08-26
+C043,1023,ATM failed,Open,2025-09-18
+C044,1018,Net banking issue,In Progress,2025-04-20
+C045,1026,ATM failed,Open,2025-09-06
+C046,1008,Net banking issue,In Progress,2025-07-06
+C047,1032,Net banking issue,Open,2025-05-30
+C048,1016,Mobile app issue,Resolved,2025-03-03
+C049,1047,Net banking issue,Open,2025-04-18
+C050,1029,Unauthorized txn,Open,2025-02-06
+C051,1048,ATM failed,In Progress,2025-04-23
+C052,1046,Mobile app issue,In Progress,2025-05-15
+C053,1023,Unauthorized txn,Resolved,2025-08-08
+C054,1000,Net banking issue,In Progress,2025-05-02
+C055,1007,Mobile app issue,Resolved,2025-01-07
+C056,1043,Net banking issue,In Progress,2025-04-27
+C057,1024,Net banking issue,Open,2025-01-23
+C058,1043,ATM failed,Resolved,2025-07-28
+C059,1001,Net banking issue,In Progress,2025-09-07
+C060,1014,Unauthorized txn,In Progress,2025-08-23
+C061,1029,Net banking issue,In Progress,2025-03-23
+C062,1026,Unauthorized txn,Open,2025-02-04
+C063,1002,Unauthorized txn,Resolved,2025-07-05
+C064,1031,Unauthorized txn,Open,2025-07-24
+C065,1015,ATM failed,Resolved,2025-03-20
+C066,1029,Net banking issue,In Progress,2025-02-26
+C067,1047,Mobile app issue,In Progress,2025-03-16
+C068,1047,ATM failed,Resolved,2025-08-10
+C069,1041,Unauthorized txn,Resolved,2025-03-16
+C070,1039,Mobile app issue,Resolved,2025-06-06
+C071,1002,Net banking issue,Open,2025-07-26
+C072,1028,Mobile app issue,Open,2025-03-31
+C073,1023,Unauthorized txn,In Progress,2025-04-11
+C074,1023,Net banking issue,Open,2025-07-11
+C075,1025,Net banking issue,Open,2025-07-27
+C076,1007,Mobile app issue,Open,2025-02-11
+C077,1042,ATM failed,In Progress,2025-04-25
+C078,1040,Unauthorized txn,Open,2025-07-09
+C079,1021,ATM failed,Open,2025-05-02
+C080,1036,ATM failed,Open,2025-04-14
+C081,1048,ATM failed,In Progress,2025-08-12
+C082,1013,ATM failed,Resolved,2025-03-29
+C083,1049,ATM failed,In Progress,2025-02-22
+C084,1000,Net banking issue,Open,2025-05-04
+C085,1008,Net banking issue,Open,2025-05-25
+C086,1007,Unauthorized txn,Open,2025-02-05
+C087,1000,Net banking issue,Open,2025-04-03
+C088,1037,Net banking issue,Open,2025-08-28
+C089,1011,Net banking issue,Open,2025-07-28
+C090,1008,Mobile app issue,In Progress,2025-07-16
+C091,1007,Unauthorized txn,Resolved,2025-04-10
+C092,1028,Net banking issue,In Progress,2025-04-02
+C093,1037,Unauthorized txn,Resolved,2025-04-19
+C094,1032,ATM failed,In Progress,2025-08-01
+C095,1002,Net banking issue,Resolved,2025-05-17
+C096,1041,Unauthorized txn,Open,2025-01-07
+C097,1030,Mobile app issue,Resolved,2025-04-24
+C098,1043,Unauthorized txn,Resolved,2025-07-19
+C099,1045,Mobile app issue,Open,2025-09-10
+C100,1005,Net banking issue,In Progress,2025-08-08
